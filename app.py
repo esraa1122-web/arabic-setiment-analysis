@@ -10,8 +10,8 @@ st.write("Enter an Arabic company review to predict its sentiment.")
 
 @st.cache_resource
 def load_artifacts():
-    vectorizer = joblib.load("artifacts/tfidf_vectorizer.joblib")
-    model = joblib.load("artifacts/logistic_regression_tfidf.joblib")
+    vectorizer = joblib.load("tfidf_vectorizer.joblib")
+    model = joblib.load("logistic_regression_tfidf.joblib")
     return vectorizer, model
 
 def preprocess_arabic(text):
