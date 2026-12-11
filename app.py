@@ -39,9 +39,9 @@ if st.button("Analyze Sentiment", type="primary"):
         confidence = float(np.max(probabilities))
 
         labels_ar = {
-            "Positive": "إيجابي 😊",
-            "Negative": "سلبي 🙁",
-            "Neutral": "محايد 😐"
+            "Positive": "إيجابي 😊| Positive",
+            "Negative": "سلبي 🙁| Negative",
+            "Neutral": "محايد 😐| Neutral "
         }
         st.subheader("Prediction")
         st.success(labels_ar.get(prediction, prediction))
